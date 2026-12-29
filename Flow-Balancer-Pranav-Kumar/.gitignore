@@ -1,0 +1,17 @@
+# Java build output
+out/
+build/
+target/
+*.class
+
+# Logs
+*.log
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Local environment / secrets
+.env
+config.local.properties
